@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Listen music</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="music">
+           <nav><i class="fa-solid fa-angles-left"></i></nav>
+           <img src="https://source.boomplaymusic.com/group10/M00/04/28/053133563ea849c6ae8147bf07a6f094_320_320.jpg" >
+           <h1>Choijara</h1>
+           <h2>Song by Roniz & Ratan Angom</h2>
+           <audio id="song">
+            <source src="Roniz & Ratan Angom - Choijaira ( Lyrics ).mp3">
+           </audio>
+           <input type="range" value="30" id="progress">
+           <div class="controls">
+               <div ><i class="fa-solid fa-backward" id="backward"></i></div>
+               <div onclick="playPause()"><i class="fa-solid fa-play" id="ctrlIcon"></i></div>
+               <div><i class="fa-solid fa-forward" id="forward"></i></div>
+           </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
